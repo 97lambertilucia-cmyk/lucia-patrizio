@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FAF1DE">
+<meta name="description" content="Lucia e Patrizio festeggiano il primo anniversario con una cerimonia simbolica. 16 maggio 2027, Tenuta Fabiana, Recale.">
+<title>Lucia e Patrizio · 16 maggio 2027</title>
+<meta name="claude:search" content="Invito digitale a mazzo di carte napoletane per una festa di anniversario: si tocca il dorso per scoprire le carte, si scorre di lato tra storia, programma, indicazioni, regalo, foto, domande e modulo di conferma presenza. Stile acquerello in lilla e salvia, pensato per il telefono. Chiamato anche invito web, sito della partecipazione.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--crema:#FAF1DE;--lilla1:#D8C2D8;--lilla:#B79AB5;--salvia:#ACB38F;--oliva:#7C8461;--senape:#E6B34B;--ink:#4F5640;--W:min(88vw,400px)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--crema);color:var(--ink);font:16px/1.5 Jost,system-ui,sans-serif;overflow:hidden}
+.tag{position:fixed;top:max(10px,env(safe-area-inset-top));left:10px;z-index:200;font-size:13px;background:var(--lilla1);color:#3d2f3d;padding:4px 10px;border-radius:20px}
+.stage{position:relative;height:100svh;display:grid;place-items:center;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.deck{position:relative;width:var(--W);height:min(calc(var(--W)*1.7),76svh);margin-top:-5svh}
+.card{position:absolute;inset:0;transform-origin:50% 135%;transition:transform .6s cubic-bezier(.25,.8,.25,1),opacity .5s;will-change:transform}
+.drag .card{transition:none}
+.card .body{transition:opacity .4s}.card[aria-hidden=true] .body{opacity:0}
+.face{position:absolute;inset:0;border-radius:18px;background:var(--crema);border:1px solid var(--lilla1);box-shadow:0 16px 36px -18px rgba(79,86,64,.5);overflow:hidden;backface-visibility:hidden}
+.flipper{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.closed .flipper{transform:rotateY(180deg)}
+.back{transform:rotateY(180deg);background:var(--lilla);border:8px solid var(--crema)}
+.back svg{width:100%;height:100%}
+.idx{position:absolute;display:flex;flex-direction:column;align-items:center;font:500 13px Jost,sans-serif;gap:2px;width:34px;pointer-events:none}
+.idx svg{width:22px;height:22px}
+.idx.tl{top:10px;left:8px}.idx.tr{top:10px;right:8px}
+.body{position:absolute;inset:0;padding:44px 26px 48px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
+.body h2{font:italic 500 32px/1.05 "Cormorant Garamond",serif;margin:0;text-align:center}
+.body p{margin:0;font-size:16px}
+.big{width:96px;height:96px;margin:0 auto;flex:none}
+.cover .body{justify-content:space-between;align-items:center;text-align:center;-webkit-mask-image:none;mask-image:none}
+.cover svg.plant{width:80%;flex:1;min-height:0}
+.names{font:italic 500 clamp(30px,9vw,40px)/1.05 "Cormorant Garamond",serif}
+.sub{font-size:14px!important}
+.k{font-weight:500}
+.btn,button{font:500 16px Jost,sans-serif;color:var(--ink);background:#fff9;border:1px solid var(--oliva);border-radius:22px;min-height:44px;padding:0 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.btn.main,button.main{background:var(--oliva);color:#fff;border-color:var(--oliva)}
+button:focus-visible,.btn:focus-visible,.card:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--oliva);outline-offset:3px}
+form{display:grid;gap:8px}
+label,.lab{font-size:14px}
+input,select,textarea{font:16px Jost,sans-serif;width:100%;min-height:44px;border:1px solid var(--lilla);border-radius:10px;padding:0 10px;background:#fff;color:var(--ink)}
+textarea{padding:8px 10px;min-height:70px}
+.ok{font-size:14px;color:#4F5640;margin:0;background:#fff9;border-left:3px solid var(--oliva);padding:6px 10px;border-radius:4px}
+.err{font-size:14px;color:#8a2f2f;margin:0}
+.chk{display:flex;align-items:flex-start;gap:10px;font-size:15px;min-height:44px;padding:6px 0}.chk input{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--oliva);margin-top:1px}
+fieldset{border:1px solid var(--lilla1);border-radius:12px;padding:8px 12px 12px;display:grid;gap:6px;margin:0}legend{font-size:14px;font-weight:500;padding:0 4px}
+.menu{margin:0;padding-left:18px;font-size:15px}.note{font-size:14px;opacity:.85}
+[hidden]{display:none!important}
+.time{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:16px;margin:0}.time dt{font-weight:500}.time dd{margin:0}
+.tbc{color:#7a5a12;font-size:14px}
+.iban{font:500 15px/1.3 Jost,monospace;letter-spacing:.04em;background:#fff9;border:1px dashed var(--lilla);border-radius:10px;padding:10px;word-break:break-all;text-align:center}
+details{border-bottom:1px solid var(--lilla1);padding:2px 0}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;font-size:16px}
+details p{padding:0 0 10px;font-size:15px}
+.nav{position:absolute;bottom:max(2svh,env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;transition:opacity .5s}
+.closed~.nav,.closed .nav{opacity:0;pointer-events:none}
+.dots{display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--lilla1);transition:.3s}
+.dots i.on{background:var(--oliva);width:22px;border-radius:4px}
+.nav button{width:44px;padding:0;font-size:22px}
+.hint{position:absolute;bottom:12svh;font:italic 500 22px "Cormorant Garamond",serif;text-align:center;transition:opacity .4s;pointer-events:none}
+.hint small{display:block;font:14px Jost,sans-serif;opacity:.85}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="tag" id="testTag" hidden>Versione di prova · non pubblicata</div>
+<main class="stage closed" id="stage">
+  <div class="deck" id="deck"></div>
+  <p class="hint" id="hint">Scopri le carte<small>tocca la carta</small></p>
+  <nav class="nav" aria-label="Carte">
+    <button id="prev" aria-label="Carta precedente">‹</button>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <button id="next" aria-label="Carta successiva">›</button>
+  </nav>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-coppe" viewBox="0 0 60 60"><path d="M12 18h36q-2 20-18 24-16-4-18-24z" fill="#E6B34B"/><path d="M24 42h12l3 10H21z" fill="#7C8461"/></symbol>
+  <symbol id="s-bastoni" viewBox="0 0 60 60"><path d="M28 56 34 4" stroke="#7C8461" stroke-width="5" stroke-linecap="round"/><path d="M31 22q12-8 16-2-8 6-16 4zM30 36q-12-6-16 0 8 6 16 2z" fill="#ACB38F"/></symbol>
+  <symbol id="s-spade" viewBox="0 0 60 60"><path d="M30 58Q20 30 30 2 40 30 30 58z" fill="#ACB38F"/><path d="M30 56Q8 40 6 14 24 30 30 56zM30 56Q52 40 54 14 36 30 30 56z" fill="#7C8461" opacity=".8"/></symbol>
+  <symbol id="s-denari" viewBox="0 0 60 60"><g fill="#B79AB5"><circle cx="30" cy="16" r="10"/><circle cx="44" cy="28" r="10"/><circle cx="38" cy="44" r="10"/><circle cx="22" cy="44" r="10"/><circle cx="16" cy="28" r="10"/></g><circle cx="30" cy="31" r="8" fill="#E6B34B"/></symbol>
+  <symbol id="s-lp" viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="#D8C2D8"/><text x="30" y="37" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="20" fill="#4F5640">L&amp;P</text></symbol>
+</svg>
+<script>
+{
+/* ===== DA COMPILARE PRIMA DELLA PUBBLICAZIONE ===== */
+const CONFIG={
+  test:true,            // true = versione di prova: le conferme NON vengono inviate. Mettere false alla pubblicazione.
+  endpoint:'https://script.google.com/macros/s/AKfycbymSBC7vQPff3YV2o9w0XaVxomTdXSnF9EfQ_RIyzg0HYK5uRyo-uhYevboRvf-nYXfBQ/exec',          // indirizzo del modulo privato (Apps Script), vedi apps-script/README.md
+  iban:'',              // es. 'IT00 X000 0000 0000 0000 0000 000'
+  intestatario:'',      // es. 'Lucia ... e Patrizio ...'
+  fotoUrl:'',           // link alla cartella condivisa per le foto
+  contatto:'',          // email o telefono per le domande sulla privacy
+  confermaEntro:''      // es. '15 aprile 2027'
+};
+/* ================================================== */
+const TBC='<span class="tbc">da confermare</span>';
+const mapsUrl='https://www.google.com/maps/search/?api=1&query=Tenuta+Fabiana+Recale+Caserta';
+const kidsSvg=`<svg viewBox="0 0 240 150" style="width:100%;flex:none" aria-hidden="true"><rect x="0" y="118" width="240" height="6" rx="3" fill="#ACB38F" opacity=".5"/><path d="M40 70h46l-6 48H46z" fill="#D8C2D8"/><path d="M63 70q-4-26 10-40-2 22-10 40zM63 70q-14-16-26-14 12 8 26 14z" fill="#7C8461"/><circle cx="56" cy="92" r="5" fill="#E6B34B"/><path d="M104 80h40l-5 38h-30z" fill="#ACB38F"/><path d="M124 80q2-22 16-30-6 18-16 30z" fill="#7C8461"/><path d="M114 96q6-6 12 0" stroke="#FAF1DE" stroke-width="3" fill="none"/><path d="M160 76h44l-6 42h-32z" fill="#E6B34B" opacity=".85"/><path d="M182 76q-10-24 2-36 2 20-2 36z" fill="#7C8461"/></svg>`;
+const big=s=>`<svg class="big" aria-hidden="true"><use href="#s-${s}"/></svg>`;
+const ibanHtml=CONFIG.iban
+ ?`<div class="iban" id="ibanTxt">${CONFIG.iban}</div>${CONFIG.intestatario?`<p class="note">Intestato a ${CONFIG.intestatario}</p>`:''}<button type="button" id="copyIban" class="main">Copia l’IBAN</button><p class="ok" id="copied" hidden role="status">IBAN copiato</p>`
+ :`<div class="iban">IBAN: ${TBC}</div>`;
+const fotoHtml=CONFIG.fotoUrl
+ ?`<a class="btn main" href="${CONFIG.fotoUrl}" target="_blank" rel="noopener">Carica le tue foto</a><p class="note">Non serve un account.</p>`
+ :`<div class="iban">Link alla cartella: ${TBC}</div>`;
+const cards=[
+ {id:'cover',s:'lp',v:'A',t:'Lucia e Patrizio'},
+ {id:'storia',s:'lp',v:'♥',t:'La nostra storia',html:`${big('lp')}<p>Ci siamo conosciuti tramite amici comuni. Poi è arrivato uno spettacolo teatrale in cui serviva qualcuno per l’audio in regia, e hanno chiamato Patrizio a dare una mano.</p><p>Da lì ci siamo legati sempre di più e, in poco tempo, ci siamo fidanzati.</p><p>Il 16 maggio 2026 ci siamo sposati in comune. Un anno dopo vogliamo festeggiare con voi, con una cerimonia simbolica.</p>`},
+ {id:'rito',s:'spade',v:'1',t:'Il rito',html:`${big('spade')}<p>Domenica <span class="k">16 maggio 2027</span>, un anno dopo il sì in comune, ci ritroviamo per una cerimonia simbolica intorno a una pianta che cresce con noi. Non è il matrimonio legale: è una festa per il nostro primo anniversario.</p><dl class="time"><dt>Ore 12:00</dt><dd>Cerimonia ${TBC}</dd><dt>Dopo</dt><dd>Pranzo e festa ${TBC}</dd><dt>Fine</dt><dd>${TBC}</dd></dl>`},
+ {id:'pranzo',s:'coppe',v:'2',t:'Il pranzo',html:`${big('coppe')}<p>Dopo il rito, pranzo e festa alla Tenuta, tra il giardino e la sala vetrata.</p><p>Il menù ${TBC}. Per allergie e intolleranze c’è uno spazio nella conferma di presenza.</p><p>Per i bambini c’è un tavolo tutto loro, con le animatrici.</p>`},
+ {id:'dove',s:'bastoni',v:'3',t:'Dove e come arrivare',html:`${big('bastoni')}<p><span class="k">Tenuta Fabiana</span><br>Recale (Caserta)</p><a class="btn main" href="${mapsUrl}" target="_blank" rel="noopener">Apri le indicazioni</a><p class="note">Indirizzo preciso, parcheggio e consigli per arrivare: ${TBC}.</p>`},
+ {id:'regalo',s:'denari',v:'4',t:'Il regalo',html:`${big('denari')}<p>Il regalo più bello è averti con noi. Se vuoi farci un pensiero, ci aiuterà a realizzare il nostro viaggio in Africa.</p>${ibanHtml}`},
+ {id:'foto',s:'lp',v:'★',t:'Le vostre foto',html:`${big('lp')}<p>Durante la festa scattate quanto volete: ci piacerebbe rivedere la giornata con i vostri occhi. Caricate qui le foto, anche dopo.</p>${fotoHtml}<p class="note">Le foto saranno visibili solo a chi ha il link.</p>`},
+ {id:'faq',s:'lp',v:'?',t:'Domande frequenti',html:`<div>
+ <details><summary>Cosa festeggiamo?</summary><p>Il nostro primo anniversario di matrimonio. Ci siamo sposati in comune il 16 maggio 2026; questa è una cerimonia simbolica, senza valore legale.</p></details>
+ <details><summary>A che ora inizia?</summary><p>Alle 12:00, ${TBC}.</p></details>
+ <details><summary>Entro quando devo confermare?</summary><p>${CONFIG.confermaEntro||TBC}.</p></details>
+ <details><summary>Posso portare i bambini?</summary><p>Certo. Hanno un tavolo loro e un menù per bambini, e stanno con le animatrici. Indicali nella conferma.</p></details>
+ <details><summary>Ho allergie o intolleranze</summary><p>Scrivile nella conferma di presenza, una per persona.</p></details>
+ <details><summary>Come vestirsi?</summary><p>${TBC}.</p></details>
+ <details><summary>Dove parcheggio?</summary><p>${TBC}.</p></details>
+ <details><summary>E se piove?</summary><p>${TBC}.</p></details>
+ <details><summary>Posso fare un regalo?</summary><p>Il regalo più bello è esserci. Trovi l’IBAN nella carta “Il regalo”.</p></details>
+ </div>`},
+ {id:'rsvp',s:'lp',v:'R',t:'Ci sarai?',html:`<form id="f" novalidate>
+  <div class="hp" aria-hidden="true"><label for="web">Non compilare</label><input id="web" tabindex="-1" autocomplete="off"></div>
+  <p class="note">Una sola conferma per famiglia o gruppo.</p>
+  <fieldset><legend>Ci siete?</legend>
+   <label class="chk"><input type="radio" name="sino" value="si" checked> Sì, ci siamo</label>
+   <label class="chk"><input type="radio" name="sino" value="no"> Purtroppo non possiamo</label></fieldset>
+  <label for="ref">Nome e cognome di chi risponde</label><input id="ref" autocomplete="name" required>
+  <label for="ctt">Telefono o email, per avvisi dell’ultimo momento</label><input id="ctt" autocomplete="email" inputmode="email">
+  <div id="si">
+   <label for="na">Quanti adulti siete</label><select id="na"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+   <div id="adRows"></div>
+   <p class="note">Opzioni di menù da confermare con la Tenuta.</p>
+   <label class="chk"><input type="checkbox" id="kids"> Portiamo anche dei bambini</label>
+   <p class="ok" id="kidsNote" hidden>La carta dei bambini è subito dopo questa.</p>
+  </div>
+  <label for="msg">Un messaggio per noi (facoltativo)</label><textarea id="msg"></textarea>
+  <label class="chk"><input type="checkbox" id="priv" required> <span>Ho letto l’informativa privacy qui sotto e acconsento al trattamento dei dati, anche sulla salute (allergie), miei e delle persone che iscrivo, compresi i minori di cui sono genitore o tutore.</span></label>
+  <details><summary>Informativa privacy</summary><p>Titolari: Lucia e Patrizio. Raccogliamo nomi, contatto, scelte di menù, allergie e intolleranze (anche dei bambini) solo per organizzare la festa. Le risposte le vedono solo noi due; allergie e menù vengono comunicati alla Tenuta Fabiana per il pranzo. Non li usiamo per altro e non li diamo a nessun altro. Li cancelliamo entro 60 giorni dalla festa ${TBC}. Per correggere o cancellare i tuoi dati: ${CONFIG.contatto||TBC}.</p></details>
+  <p class="err" id="err" role="alert" hidden></p>
+  <button type="submit" id="go" class="main">Conferma</button>
+  <p class="ok" id="done" hidden role="status"></p></form>`},
+ {id:'bimbi',s:'lp',v:'B',t:'I bambini',hidden:true,html:`${kidsSvg}<p>Per i più piccoli c’è un tavolo tutto loro. Durante il pranzo staranno con le animatrici, tra giochi e un laboratorio, e voi potrete godervi la festa.</p><p class="k">Il menù bimbi</p><p class="note">Da confermare con la Tenuta.</p><form id="f2" novalidate><label for="nk">Quanti bambini</label><select id="nk"><option>1</option><option>2</option><option>3</option><option>4</option></select><div id="kidRows"></div><p class="err" id="err2" role="alert" hidden></p><button type="submit" id="go2" class="main">Conferma</button><p class="ok" id="done2" hidden role="status"></p></form>`}
+];
+const deck=document.getElementById('deck'),stage=document.getElementById('stage'),dots=document.getElementById('dots'),hint=document.getElementById('hint');
+if(CONFIG.test)document.getElementById('testTag').hidden=false;
+const ix=(s,v)=>`<div class="idx tl"><span>${v}</span><svg><use href="#s-${s}"/></svg></div><div class="idx tr"><span>${v}</span><svg><use href="#s-${s}"/></svg></div>`;
+const plant=`<svg class="plant" viewBox="0 0 200 260" aria-hidden="true"><path d="M100 210 96 80" stroke="#7C8461" stroke-width="6" stroke-linecap="round"/><path d="M98 150Q60 120 40 70 80 95 98 150zM99 130Q140 100 165 55 120 80 99 130z" fill="#ACB38F"/><path d="M97 110Q70 80 72 40 92 70 97 110zM98 105Q125 75 130 35 105 65 98 105z" fill="#7C8461" opacity=".85"/><g fill="#B79AB5"><circle cx="96" cy="58" r="13"/><circle cx="114" cy="70" r="13"/><circle cx="108" cy="90" r="13"/><circle cx="84" cy="90" r="13"/><circle cx="78" cy="70" r="13"/></g><circle cx="96" cy="75" r="10" fill="#E6B34B"/><path d="M55 200h90q-4 40-45 48-41-8-45-48z" fill="#E6B34B"/><path d="M80 246h40l6 12H74z" fill="#7C8461"/></svg>`;
+const back=`<div class="face back"><svg viewBox="0 0 100 160" aria-hidden="true"><defs><pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M10 3Q16 10 10 17Q4 10 10 3z" fill="#D8C2D8" opacity=".55"/></pattern></defs><rect width="100" height="160" fill="url(#p)"/><rect x="6" y="6" width="88" height="148" rx="6" fill="none" stroke="#FAF1DE"/><circle cx="50" cy="80" r="18" fill="#FAF1DE"/><text x="50" y="86" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="17" fill="#4F5640">L&amp;P</text></svg></div>`;
+deck.innerHTML=cards.map((c,i)=>{
+ const inner=c.id==='cover'
+  ?`<div class="face cover">${ix(c.s,c.v)}<div class="body">${plant}<div><div class="names">${c.t}</div><p>16 maggio 2027</p><p class="sub">Primo anniversario · cerimonia simbolica</p></div></div></div>`
+  :`<div class="face">${ix(c.s,c.v)}<div class="body"><h2>${c.t}</h2>${c.html}</div></div>`;
+ return `<section class="card" data-id="${c.id}" ${c.hidden?'hidden':''} aria-label="${c.t}" role="group"><div class="flipper">${inner}${i===0?back:''}</div></section>`}).join('');
+const all=[...deck.children];
+let list=all.filter(e=>!e.hidden),pos=0,open=false,W=deck.clientWidth;
+function refresh(){list=all.filter(e=>!e.hidden);dots.innerHTML=list.map(()=>'<i></i>').join('');layout(pos)}
+function layout(p){const r=Math.round(p);list.forEach((el,i)=>{const d=i-p,a=Math.abs(d);
+ if(!open){el.style.transform=i?'none':'';el.style.opacity=i?0:1;el.style.zIndex=100-i;return}
+ el.style.transform=`translateX(${d*14}px) rotate(${d*7}deg)`;
+ el.style.opacity=a>3.2?0:1;el.style.zIndex=Math.round(100-a*10);
+ el.setAttribute('aria-hidden',a>.5?'true':'false');el.inert=a>.5});
+ [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===r))}
+function go(i){pos=Math.max(0,Math.min(list.length-1,i));layout(pos);if(open)hint.style.opacity=0}
+function openDeck(){if(open)return;stage.classList.remove('closed');hint.style.opacity=0;
+ setTimeout(()=>{open=true;list.forEach((el,i)=>el.style.transitionDelay=i*90+'ms');layout(0);
+  setTimeout(()=>{list.forEach(el=>el.style.transitionDelay='');hint.innerHTML='Scorri le carte<small>trascina di lato</small>';hint.style.opacity=1;
+   go(.35);setTimeout(()=>{pos=0;layout(0)},550)},900)},950)}
+refresh();
+all[0].addEventListener('click',()=>{if(!open)openDeck()});
+all[0].tabIndex=0;
+all[0].addEventListener('keydown',e=>{if(!open&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openDeck()}});
+document.getElementById('prev').onclick=()=>go(Math.round(pos)-1);
+document.getElementById('next').onclick=()=>go(Math.round(pos)+1);
+addEventListener('keydown',e=>{if(!open||e.target.matches('input,select,textarea,summary'))return;if(e.key==='ArrowRight')go(Math.round(pos)+1);if(e.key==='ArrowLeft')go(Math.round(pos)-1)});
+let sx=null,sy=0,start=0,moved=false;
+stage.addEventListener('pointerdown',e=>{if(!open||e.target.closest('input,select,textarea,button,a,label,summary'))return;sx=e.clientX;sy=e.clientY;start=Math.round(pos);moved=false;W=deck.clientWidth});
+stage.addEventListener('pointermove',e=>{if(sx===null)return;const dx=e.clientX-sx;if(!moved&&Math.abs(dx)<8)return;if(!moved&&Math.abs(e.clientY-sy)>Math.abs(dx)){sx=null;return}moved=true;stage.classList.add('drag');pos=start-dx/(W*.8);pos=Math.max(-.3,Math.min(list.length-.7,pos));layout(pos)});
+const end=e=>{if(sx===null)return;stage.classList.remove('drag');const dx=e.clientX-sx;sx=null;if(!moved)return;go(Math.abs(dx)>W*.18?start-Math.sign(dx):start)};
+stage.addEventListener('pointerup',end);stage.addEventListener('pointercancel',end);
+
+const $=id=>document.getElementById(id);
+const bimbi=all.find(e=>e.dataset.id==='bimbi');
+const MENU_AD=['Menù della Tenuta','Vegetariano','Vegano'],MENU_KID=['Menù bimbi','Vegetariano'];
+const opts=a=>a.map(x=>`<option>${x}</option>`).join('');
+function rows(box,n,prefix,kid){const old=[...box.querySelectorAll('fieldset')].map(f=>[...f.querySelectorAll('input,select')].map(i=>i.value));
+ box.innerHTML=Array.from({length:n},(_,i)=>`<fieldset><legend>${kid?'Bambino':'Adulto'} ${i+1}</legend><label for="${prefix}n${i}">Nome e cognome</label><input id="${prefix}n${i}" ${kid||i?'':'value=""'} autocomplete="off" required>${kid?`<label for="${prefix}e${i}">Età</label><input id="${prefix}e${i}" inputmode="numeric" required>`:''}<label for="${prefix}m${i}">Menù</label><select id="${prefix}m${i}">${opts(kid?MENU_KID:MENU_AD)}</select><label for="${prefix}a${i}">Allergie o intolleranze</label><input id="${prefix}a${i}" placeholder="nessuna" autocomplete="off"></fieldset>`).join('');
+ old.forEach((v,i)=>{if(i<n)[...box.querySelectorAll('fieldset')[i].querySelectorAll('input,select')].forEach((el,j)=>{if(v[j]!==undefined)el.value=v[j]})})}
+const na=$('na'),nk=$('nk'),adRows=$('adRows'),kidRows=$('kidRows'),kids=$('kids');
+na.onchange=()=>rows(adRows,+na.value,'ad',false);rows(adRows,+na.value,'ad',false);
+nk.onchange=()=>rows(kidRows,+nk.value,'kd',true);rows(kidRows,+nk.value,'kd',true);
+const attend=()=>document.querySelector('input[name=sino]:checked').value==='si';
+function sync(){const s=attend();$('si').hidden=!s;const k=s&&kids.checked;bimbi.hidden=!k;$('kidsNote').hidden=!k;
+ $('go').textContent=k?'Avanti: i bambini':'Conferma';refresh()}
+document.querySelectorAll('input[name=sino]').forEach(r=>r.onchange=sync);
+kids.onchange=()=>{sync();if(kids.checked)bimbi.animate([{opacity:0},{opacity:1}],{duration:500})};
+function val(form,errBox){const bad=[...form.querySelectorAll('[required]')].find(el=>el.closest('[hidden]')?false:(el.type==='checkbox'?!el.checked:!el.value.trim()));
+ if(bad){errBox.textContent=bad.type==='checkbox'?'Serve il consenso alla privacy per inviare la conferma.':'Mancano dei campi obbligatori: completa i campi evidenziati.';errBox.hidden=false;bad.focus();bad.style.outline='2px solid #8a2f2f';bad.addEventListener('input',()=>bad.style.outline='',{once:true});return false}
+ errBox.hidden=true;return true}
+function collect(){const yes=attend(),g=(p,n)=>Array.from({length:n},(_,i)=>({nome:$(p+'n'+i).value.trim(),età:$(p+'e'+i)?.value.trim()||'',menù:$(p+'m'+i).value,allergie:$(p+'a'+i).value.trim()}));
+ return{inviato:new Date().toISOString(),presenza:yes?'sì':'no',referente:$('ref').value.trim(),contatto:$('ctt').value.trim(),
+  adulti:yes?g('ad',+na.value):[],bambini:yes&&kids.checked?g('kd',+nk.value):[],messaggio:$('msg').value.trim(),privacy:true}}
+async function send(btn,doneEl,errEl){
+ if($('web').value)return;
+ const data=collect();btn.disabled=true;btn.textContent='Invio…';
+ try{
+  if(CONFIG.endpoint){await fetch(CONFIG.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data)})}
+  else{try{const k='lp-prova';const a=JSON.parse(localStorage.getItem(k)||'[]');a.push(data);localStorage.setItem(k,JSON.stringify(a))}catch(_){}}
+  doneEl.textContent=CONFIG.endpoint?(data.presenza==='sì'?'Grazie! Abbiamo ricevuto la vostra conferma: ci vediamo il 16 maggio.':'Grazie per averci avvisato. Ci mancherete!'):'PROVA: la conferma è stata salvata solo su questo telefono e non è stata inviata a nessuno.';
+  doneEl.hidden=false;btn.hidden=true;window.__lastRsvp=data;
+ }catch(e){errEl.textContent='Non siamo riusciti a inviare. Controlla la connessione e riprova.';errEl.hidden=false;btn.disabled=false;btn.textContent='Riprova'}}
+$('f').addEventListener('submit',e=>{e.preventDefault();if(!val($('f'),$('err')))return;
+ if(attend()&&kids.checked){$('err').hidden=true;go(list.indexOf(bimbi));return}
+ send($('go'),$('done'),$('err'))});
+$('f2').addEventListener('submit',e=>{e.preventDefault();if(!val($('f'),$('err2'))){go(list.indexOf(all.find(x=>x.dataset.id==='rsvp')));return}
+ if(!val($('f2'),$('err2')))return;send($('go2'),$('done2'),$('err2'))});
+sync();
+const cp=$('copyIban');if(cp)cp.onclick=async()=>{const t=$('ibanTxt').textContent;try{await navigator.clipboard.writeText(t)}catch(e){const r=document.createRange();r.selectNodeContents($('ibanTxt'));getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}$('copied').hidden=false};
+}
+</script>
+</body>
+</html>

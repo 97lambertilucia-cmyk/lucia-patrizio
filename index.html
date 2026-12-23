@@ -93,7 +93,7 @@ const CONFIG={
   endpoint:'https://script.google.com/macros/s/AKfycbymSBC7vQPff3YV2o9w0XaVxomTdXSnF9EfQ_RIyzg0HYK5uRyo-uhYevboRvf-nYXfBQ/exec',          // indirizzo del modulo privato (Apps Script), vedi apps-script/README.md
   iban:'',              // es. 'IT00 X000 0000 0000 0000 0000 000'
   intestatario:'',      // es. 'Lucia ... e Patrizio ...'
-  fotoUrl:'https://photos.app.goo.gl/c87SWedidHraub6M7',           // link alla cartella condivisa per le foto
+  fotoUrl:'https://drive.google.com/drive/folders/1_BbMDoL04kXXZtAGAfzwSdKVQw7ErNoQ?usp=sharing',           // link alla cartella condivisa per le foto
   contatto:'',          // email o telefono per le domande sulla privacy
   confermaEntro:''      // es. '15 aprile 2027'
 };
@@ -106,7 +106,7 @@ const ibanHtml=CONFIG.iban
  ?`<div class="iban" id="ibanTxt">${CONFIG.iban}</div>${CONFIG.intestatario?`<p class="note">Intestato a ${CONFIG.intestatario}</p>`:''}<button type="button" id="copyIban" class="main">Copia l’IBAN</button><p class="ok" id="copied" hidden role="status">IBAN copiato</p>`
  :`<div class="iban">IBAN: ${TBC}</div>`;
 const fotoHtml=CONFIG.fotoUrl
- ?`<a class="btn main" href="${CONFIG.fotoUrl}" target="_blank" rel="noopener">Carica le tue foto</a><p class="note">Serve un account Google (anche gratuito). Le foto restano nell’album condiviso.</p>`
+ ?`<a class="btn main" href="${CONFIG.fotoUrl}" target="_blank" rel="noopener">Carica le tue foto</a><p class="note">Non serve un account. Le foto restano nella cartella condivisa.</p>`
  :`<div class="iban">Link alla cartella: ${TBC}</div>`;
 const cards=[
  {id:'cover',s:'lp',v:'A',t:'Lucia e Patrizio'},
